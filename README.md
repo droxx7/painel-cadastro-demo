@@ -2,7 +2,7 @@
 
 Protótipo navegável de um painel web que organiza o pedido de cadastro de clientes numa distribuidora: o vendedor envia o pedido, a equipe de cadastro atende numa fila e a gestão acompanha os números.
 
-**Abrir o protótipo:** LINK_VERCEL
+**Abrir o protótipo:** https://painel-cadastro-demo.vercel.app
 
 ![Capa](docs/capa.png)
 
@@ -46,7 +46,7 @@ Há também um [vídeo de 42 segundos](docs/video-prototipo.mp4) navegando pelo 
 
 ## Como abrir
 
-- **Online:** LINK_VERCEL
+- **Online:** https://painel-cadastro-demo.vercel.app
 - **No seu computador:** baixe o arquivo `index.html` e abra no navegador. Ele não precisa de internet nem de instalação.
 
 No protótipo, clique em "Entrar com Google" para entrar. O botão "Menu", no canto superior esquerdo, abre a navegação lateral, e a barra de baixo leva direto a cada tela.
